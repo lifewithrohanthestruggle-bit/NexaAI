@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "RONIX AI",
+    "slug": "ronix-ai-os",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "ronixai",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Connect to your Ronix AI backend on your local network.",
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      }
+    },
+    "android": {
+      "permissions": ["INTERNET"],
+      "usesCleartextTraffic": true
+    },
+    "web": { "bundler": "metro" }
+  }
+}
