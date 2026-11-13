@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
